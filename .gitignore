@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Large data files — download via setup_dataset.py
+data/raw/
+data/processed/
+
+# Trained model artefacts — reproduce via training scripts
+models/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Word temp files
+report/~$*
+
+# Report generation script (keep final report, not generator)
+generate_report.py

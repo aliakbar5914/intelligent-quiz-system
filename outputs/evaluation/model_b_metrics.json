@@ -1,0 +1,16 @@
+{
+  "ranker_accuracy": 0.9417970810620714,
+  "validity_rate": 1.0,
+  "uniqueness_rate": 1.0,
+  "distractor_prf": {
+    "precision": 0.06935714285714285,
+    "recall": 0.03450869082757628,
+    "f1": 0.04292586777302268,
+    "top3_hit_rate": 0.23,
+    "validity_rate": 1.0,
+    "uniqueness_rate": 1.0,
+    "avg_latency_s": 0.1540055274963379,
+    "hint_precision_at_1": 0.27,
+    "hint_precision_at_3": 0.7
+  }
+}
